@@ -3,6 +3,8 @@
 # -- ! Superstore Sales Dashboard ! --
 ### *Interactive Business Intelligence Dashboard for Sales, Profit & Discount Analysis*
 
+### Explanation Video Link: https://drive.google.com/file/d/11ElQw-GAdcSYss3Qgla_bV3CMSwVpK4h/view?usp=drive_link
+
 <br/>
 
 > *"Data is only as useful as the story it tells — turn raw rows into decisions."*
